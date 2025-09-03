@@ -1,0 +1,341 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2025-05-15 16:39:10.061436",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "operation_type",
+  "naming_series",
+  "column_break_jhhg",
+  "branch",
+  "manual_ref_no",
+  "section_break_ybxq",
+  "date",
+  "departure_date",
+  "aol",
+  "shipper",
+  "notify",
+  "air_line",
+  "employee",
+  "do_no",
+  "flight_no",
+  "iata_code",
+  "emergency_contact",
+  "of_houses",
+  "clearance_co",
+  "marine_pollutant",
+  "type",
+  "container_type",
+  "column_break_hdbx",
+  "mawb_no",
+  "arrival_date",
+  "aod",
+  "consignee",
+  "notifys",
+  "origin_agent",
+  "sales_man",
+  "do_date",
+  "agreement",
+  "final_dest",
+  "tos",
+  "commodity",
+  "client",
+  "representative_date",
+  "activity_and_account_tab",
+  "activity",
+  "account_information_section",
+  "income_account_copy",
+  "column_break_ybdo",
+  "expense_account"
+ ],
+ "fields": [
+  {
+   "default": "Import",
+   "fieldname": "operation_type",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "in_list_view": 1,
+   "label": "Operation Type",
+   "options": "\nImport\nExport",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "default": "AIR-.YYYY.-",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Series",
+   "options": "AIR-.YYYY.-"
+  },
+  {
+   "fieldname": "column_break_jhhg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Branch",
+   "options": "Branch",
+   "reqd": 1
+  },
+  {
+   "fieldname": "manual_ref_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Manual Ref No",
+   "options": "Branch",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_ybxq",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date"
+  },
+  {
+   "fieldname": "departure_date",
+   "fieldtype": "Date",
+   "label": "Departure Date"
+  },
+  {
+   "fieldname": "aol",
+   "fieldtype": "Link",
+   "label": "A.O.L",
+   "options": "Territory"
+  },
+  {
+   "fieldname": "shipper",
+   "fieldtype": "Link",
+   "label": "Shipper",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "notify",
+   "fieldtype": "Data",
+   "label": "Notify",
+   "options": "Supplier"
+  },
+  {
+   "fieldname": "air_line",
+   "fieldtype": "Data",
+   "label": "Air Line"
+  },
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "label": "Employee",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "do_no",
+   "fieldtype": "Data",
+   "label": "D/O no"
+  },
+  {
+   "fieldname": "flight_no",
+   "fieldtype": "Data",
+   "label": "Flight No"
+  },
+  {
+   "fieldname": "iata_code",
+   "fieldtype": "Data",
+   "label": "IATA Code"
+  },
+  {
+   "fieldname": "emergency_contact",
+   "fieldtype": "Data",
+   "label": "Emergency Contact"
+  },
+  {
+   "fieldname": "of_houses",
+   "fieldtype": "Data",
+   "label": "# Of Houses"
+  },
+  {
+   "fieldname": "clearance_co",
+   "fieldtype": "Data",
+   "label": "Clearance Co"
+  },
+  {
+   "fieldname": "marine_pollutant",
+   "fieldtype": "Select",
+   "label": "Marine Pollutant",
+   "options": "\nYes\nNo"
+  },
+  {
+   "fieldname": "type",
+   "fieldtype": "Select",
+   "label": "Type",
+   "options": "\nBack To Back\nDirect\nConsolidation"
+  },
+  {
+   "fieldname": "container_type",
+   "fieldtype": "Select",
+   "label": "Container Type",
+   "options": "\nFCL\nLCL\nRoro\nBulk\nOther"
+  },
+  {
+   "fieldname": "column_break_hdbx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mawb_no",
+   "fieldtype": "Data",
+   "label": "MAWB No"
+  },
+  {
+   "fieldname": "arrival_date",
+   "fieldtype": "Date",
+   "label": "Arrival Date"
+  },
+  {
+   "fieldname": "aod",
+   "fieldtype": "Link",
+   "label": "A.O.D",
+   "options": "Territory"
+  },
+  {
+   "fieldname": "consignee",
+   "fieldtype": "Link",
+   "label": "Consignee",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "notifys",
+   "fieldtype": "Data",
+   "label": "Notifys",
+   "options": "Territory"
+  },
+  {
+   "fieldname": "origin_agent",
+   "fieldtype": "Link",
+   "label": "Origin Agent",
+   "options": "Sales Person"
+  },
+  {
+   "fieldname": "sales_man",
+   "fieldtype": "Link",
+   "label": "Sales Man",
+   "options": "Sales Person"
+  },
+  {
+   "fieldname": "do_date",
+   "fieldtype": "Date",
+   "label": "D/O Date",
+   "options": "Sales Person"
+  },
+  {
+   "fieldname": "agreement",
+   "fieldtype": "Data",
+   "label": "Agreement",
+   "options": "Sales Person"
+  },
+  {
+   "fieldname": "final_dest",
+   "fieldtype": "Link",
+   "label": "Final Dest",
+   "options": "Territory"
+  },
+  {
+   "fieldname": "tos",
+   "fieldtype": "Data",
+   "label": "TOS",
+   "options": "Territory"
+  },
+  {
+   "fieldname": "commodity",
+   "fieldtype": "Data",
+   "label": "Commodity"
+  },
+  {
+   "fieldname": "client",
+   "fieldtype": "Link",
+   "label": "Client",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "representative_date",
+   "fieldtype": "Date",
+   "label": "Representative Date",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "activity_and_account_tab",
+   "fieldtype": "Tab Break",
+   "label": "Activity and Account"
+  },
+  {
+   "default": "121-Custom Clearance Air",
+   "fieldname": "activity",
+   "fieldtype": "Link",
+   "label": "Activity",
+   "options": "Activity"
+  },
+  {
+   "fieldname": "account_information_section",
+   "fieldtype": "Section Break",
+   "label": "Account Information"
+  },
+  {
+   "fetch_from": "activity.income_account",
+   "fieldname": "income_account_copy",
+   "fieldtype": "Link",
+   "label": "Income Account Copy",
+   "options": "Account"
+  },
+  {
+   "fieldname": "column_break_ybdo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "activity.expense_account",
+   "fieldname": "expense_account",
+   "fieldtype": "Link",
+   "label": "Expense Account",
+   "options": "Account"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [
+  {
+   "group": "Accrual Expense",
+   "link_doctype": "Accrual Expense",
+   "link_fieldname": "air_clearance_operation"
+  },
+  {
+   "group": "Invoice, Performa & Credit Note",
+   "link_doctype": "Sales Invoice",
+   "link_fieldname": "custom_air_clearance_operation"
+  }
+ ],
+ "modified": "2025-08-27 17:44:35.293045",
+ "modified_by": "Administrator",
+ "module": "Logistic Management",
+ "name": "Air Clearance Operation",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,77 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-04-30 01:36:23.535526",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "document_type",
+  "received",
+  "column_break_ewnv",
+  "received_on",
+  "file",
+  "column_break_gafz",
+  "comments",
+  "section_break_rtwb",
+  "amount"
+ ],
+ "fields": [
+  {
+   "fieldname": "document_type",
+   "fieldtype": "Select",
+   "label": "Document Type",
+   "options": "\nCommercial Invoice\nPacking List\nBill of Lading\nAir Waybill\nSea Waybill\nInsurance Certificate\nCertificate of Origin\nExport License\nImport License\nInspection Certificate\nCustoms Declaration\nFreight Invoice\nDelivery Note\nPurchase Order\nSales Order\nLetter of Credit\nProforma Invoice\nMaterial Safety Data Sheet (MSDS)\nOthers"
+  },
+  {
+   "fieldname": "received",
+   "fieldtype": "Select",
+   "label": "Received",
+   "options": "\nNo\nYes"
+  },
+  {
+   "fieldname": "column_break_ewnv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "received_on",
+   "fieldtype": "Date",
+   "label": "Received On"
+  },
+  {
+   "fieldname": "file",
+   "fieldtype": "Attach Image",
+   "label": "File"
+  },
+  {
+   "fieldname": "column_break_gafz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "comments",
+   "fieldtype": "Small Text",
+   "label": "Comments"
+  },
+  {
+   "fieldname": "section_break_rtwb",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "label": "Amount"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-07-12 02:30:54.776490",
+ "modified_by": "Administrator",
+ "module": "Logistic Management",
+ "name": "Dossier Document",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

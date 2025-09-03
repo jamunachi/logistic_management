@@ -1,0 +1,361 @@
+{
+ "actions": [],
+ "autoname": "ACR-EXP-.YYYY.-.#####",
+ "creation": "2025-07-12 00:49:46.144561",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "expense_no",
+  "file_serial",
+  "invoiced_by",
+  "prepared_by",
+  "invoice_no",
+  "column_break_1",
+  "company",
+  "branch",
+  "master_no",
+  "manual_ref_no",
+  "supplier",
+  "invoice_date",
+  "position",
+  "supplier_name",
+  "column_break_wson",
+  "date",
+  "house_no",
+  "internal",
+  "external",
+  "currency",
+  "rate",
+  "section_break_kuiq",
+  "item",
+  "expense_account",
+  "section_break_6",
+  "air_operation",
+  "sea_operation",
+  "over_land",
+  "in_land",
+  "air_clearance_operation",
+  "land_clearance_operation",
+  "sea_clearance_operation",
+  "remarks",
+  "column_break_bkbx",
+  "vat_amount",
+  "total_details",
+  "amount",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "expense_no",
+   "fieldtype": "Barcode",
+   "in_list_view": 1,
+   "label": "Expense No",
+   "options": "Today",
+   "read_only": 1
+  },
+  {
+   "fieldname": "file_serial",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "File Serial",
+   "options": "Today"
+  },
+  {
+   "fieldname": "invoiced_by",
+   "fieldtype": "Select",
+   "label": "Invoiced By",
+   "options": "\nAgents\nClients"
+  },
+  {
+   "fieldname": "prepared_by",
+   "fieldtype": "Link",
+   "label": "Prepared By",
+   "options": "User"
+  },
+  {
+   "fieldname": "invoice_no",
+   "fieldtype": "Data",
+   "label": "Invoice No",
+   "options": "User"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "label": "Branch",
+   "options": "Branch"
+  },
+  {
+   "fieldname": "master_no",
+   "fieldtype": "Data",
+   "label": "Master No",
+   "options": "Branch"
+  },
+  {
+   "fieldname": "supplier",
+   "fieldtype": "Link",
+   "label": "Supplier",
+   "options": "Supplier"
+  },
+  {
+   "fieldname": "invoice_date",
+   "fieldtype": "Date",
+   "label": "Invoice Date   ",
+   "options": "User"
+  },
+  {
+   "fieldname": "position",
+   "fieldtype": "Data",
+   "label": "Position"
+  },
+  {
+   "fetch_from": "supplier.supplier_name",
+   "fieldname": "supplier_name",
+   "fieldtype": "Data",
+   "label": "Supplier Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_wson",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date",
+   "options": "Today",
+   "reqd": 1
+  },
+  {
+   "fieldname": "house_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "House No",
+   "options": "Today"
+  },
+  {
+   "default": "0",
+   "fieldname": "internal",
+   "fieldtype": "Check",
+   "label": "Internal"
+  },
+  {
+   "default": "0",
+   "fieldname": "external",
+   "fieldtype": "Check",
+   "label": "External"
+  },
+  {
+   "depends_on": "eval:(doc.transfer_type != 'Transfer') && (doc.company)",
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "label": "Currency",
+   "options": "Currency"
+  },
+  {
+   "default": "1",
+   "fieldname": "rate",
+   "fieldtype": "Float",
+   "label": "Rate",
+   "options": "Currency"
+  },
+  {
+   "fieldname": "section_break_kuiq",
+   "fieldtype": "Section Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "item",
+   "fieldtype": "Table",
+   "label": "Item",
+   "options": "Accrual Expense Item"
+  },
+  {
+   "depends_on": "eval:(doc.transfer_type != 'Transfer') && (doc.company)",
+   "fieldname": "expense_account",
+   "fieldtype": "Link",
+   "label": "Expense Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "section_break_6",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "air_operation",
+   "fieldtype": "Link",
+   "label": "Air Operation",
+   "no_copy": 1,
+   "options": "Air Operation",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "sea_operation",
+   "fieldtype": "Link",
+   "label": "Sea Operation",
+   "no_copy": 1,
+   "options": "Sea Operation",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "over_land",
+   "fieldtype": "Link",
+   "label": " Over Land",
+   "no_copy": 1,
+   "options": "Over Land",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "in_land",
+   "fieldtype": "Link",
+   "label": "In Land",
+   "no_copy": 1,
+   "options": "In Land",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "air_clearance_operation",
+   "fieldtype": "Link",
+   "label": "Air Clearance Operation",
+   "no_copy": 1,
+   "options": "Air Clearance Operation",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "land_clearance_operation",
+   "fieldtype": "Link",
+   "label": "Land Clearance Operation",
+   "no_copy": 1,
+   "options": "Land Clearance Operation",
+   "print_hide": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "sea_clearance_operation",
+   "fieldtype": "Link",
+   "label": "Sea Clearance Operation",
+   "no_copy": 1,
+   "options": "Sea Clearance Operation",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Long Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "column_break_bkbx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "vat_amount",
+   "fieldtype": "Currency",
+   "label": "Vat amount"
+  },
+  {
+   "fieldname": "total_details",
+   "fieldtype": "Currency",
+   "label": "Total Details"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "label": "Total with Vat"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Accrual Expense",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "manual_ref_no",
+   "fieldtype": "Data",
+   "label": "Manual Ref No",
+   "options": "Branch"
+  }
+ ],
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-08-19 12:02:43.774772",
+ "modified_by": "Administrator",
+ "module": "Logistic Management",
+ "name": "Accrual Expense",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accounts User",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accounts Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
